@@ -1,0 +1,17 @@
+{
+  "name": "25wh5a0508_devops",
+  "version": "1.0.0",
+  "description": "Event Registration Form Project",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^4.22.2",
+    "mysql2": "^3.22.6"
+  },
+  "keywords": []
+}
